@@ -1,0 +1,7 @@
+.git
+.next
+node_modules
+.yarn
+.pnp.*
+.env*
+*.tsbuildinfo
